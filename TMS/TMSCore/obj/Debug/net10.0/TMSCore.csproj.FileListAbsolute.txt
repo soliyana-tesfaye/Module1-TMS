@@ -1,0 +1,14 @@
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\bin\Debug\net10.0\TMSCore.exe
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\bin\Debug\net10.0\TMSCore.deps.json
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\bin\Debug\net10.0\TMSCore.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\bin\Debug\net10.0\TMSCore.dll
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\bin\Debug\net10.0\TMSCore.pdb
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.dll
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\refint\TMSCore.dll
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.pdb
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\TMSCore.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\AAUI\TMS\TMSCore\obj\Debug\net10.0\ref\TMSCore.dll
